@@ -10,17 +10,30 @@ body {
     margin: 0 auto;
 }
 
+.bold-text {
+    font-weight: 900;
+    display: block;
+}
+
+h1 .bold-text {
+    font-size: 80px;
+}
+
+h2 .bold-text {
+    font-size: 60px;
+}
+
 h1,
 h2 {
     font-weight: 300;
 }
 
 h1 {
-    font-size: 80px;
+    font-size: 60px;
 }
 
 h2 {
-    font-size: 60px;
+    font-size: 42px;
 }
 
 h3 {
@@ -28,18 +41,16 @@ h3 {
     font-weight: 900;
 }
 
-.small-text {
-    font-size: 16px;
-}
-
-span{
-    display:block;
+a {
+    color: #99D930;
     font-weight: 900;
 }
 
-a{
-    color: #99d930;
-}
-a:hover{
+a:hover,
+a:focus {
     color: #131313;
+}
+
+.small-text {
+    font-size: 16px;
 }
