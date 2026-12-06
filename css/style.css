@@ -29,19 +29,14 @@ h2 {
     font-weight: 300; 
 }
 
-h1,
-h2,
-h3,
-p {
-    margin-top: 0;
-}
-
 h1 {
     font-size: 60px;
+    margin-top: 0;
 }
 
 h2 {
     font-size: 42px;
+    margin-top: 0;
 }
 
 h3 {
@@ -77,4 +72,19 @@ section {
 .inverse {
     color: #fff;
     background: #252525;
+}
+
+.btn {
+    display: inline-block;
+    color: #252525;
+    text-decoration: none;
+    background: #99D930;
+    padding: 10px 25px;
+    margin-top: 25px;
+}
+
+.btn:hover,
+.btn:focus {
+    background: #252525;
+    color: #fff;
 }
